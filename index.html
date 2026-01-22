@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Four Seasons Category Viewer</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>Four Seasons Category Viewer</h1>
+      <p>Heating, Air Conditioning, Plumbing, and Electric</p>
+      <p class="subtitle">Built by Zuper Team</p>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <div class="controls-grid">
+        <div class="form-group">
+          <label for="region-select">Select Region</label>
+          <select id="region-select">
+            <option value="">Choose a region...</option>
+            <option value="staging">Zuper Staging</option>
+            <option value="us-east-1">Zuper Live</option>
+          </select>
+        </div>
+        <div></div>
+        <button class="fetch-btn" id="fetch-btn">Fetch Categories</button>
+      </div>
+    </div>
+
+    <!-- Search Container -->
+    <div class="search-container">
+      <div class="search-wrapper">
+        <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 17C13.4183 17 17 13.4183 17 9C17 4.58172 13.4183 1 9 1C4.58172 1 1 4.58172 1 9C1 13.4183 4.58172 17 9 17Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M19 19L14.65 14.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <input 
+          type="text" 
+          id="search-input" 
+          placeholder="Search categories or UIDs..."
+          autocomplete="off"
+        />
+      </div>
+    </div>
+
+    <!-- Category Navigation -->
+    <div class="category-nav">
+      <h3>Quick Navigation</h3>
+      <div class="nav-buttons"></div>
+    </div>
+
+    <!-- Content Area -->
+    <div id="content">
+      <div class="empty-state">
+        <h3>Ready to fetch categories</h3>
+        <p>Select a region and click "Fetch Categories" to get started</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
